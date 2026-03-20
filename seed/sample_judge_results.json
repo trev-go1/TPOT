@@ -1,0 +1,602 @@
+[
+  {
+    "trace_index": 0,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1245,
+    "judge_output_token_count": 890,
+    "judge_latency_ms": 2345,
+    "judge_cost_usd": 0.0172,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "All source content fully translated with no omissions."},
+      "accuracy_meaning": {"score": 4, "label": "Good", "why": "Meaning accurately preserved. Minor stylistic difference in 'maintaining' rendered as 'maintenir' rather than more natural 'assurer'."},
+      "compliance_legal_integrity": {"score": "NA", "label": "NA", "why": "No legal or compliance-sensitive content in this general training introduction."},
+      "dialect_consistency": {"score": 2, "label": "Below Average", "why": "Uses 'sécuritaire' correctly (Canadian) but 'environnement de travail' is neutral rather than distinctly Canadian. Missing typical Canadian French markers throughout."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "No grammatical errors detected. All verb conjugations and agreements are correct."},
+      "sentence_flow_clarity": {"score": 4, "label": "Good", "why": "Text reads naturally with good flow. Sentence structure closely mirrors English but remains idiomatic in French."},
+      "consistency_across_translation": {"score": 5, "label": "Excellent", "why": "Consistent terminology and tone throughout the translation."},
+      "cultural_relevance": {"score": 4, "label": "Good", "why": "Content is culturally appropriate for Canadian French audience. No culturally inappropriate references."},
+      "tone_formality": {"score": 4, "label": "Good", "why": "Appropriate formal-but-approachable tone for workplace training material. Uses 'vous' form correctly."}
+    }
+  },
+  {
+    "trace_index": 1,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1312,
+    "judge_output_token_count": 934,
+    "judge_latency_ms": 2567,
+    "judge_cost_usd": 0.0189,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "All UI strings and descriptions fully translated. JSON structure preserved."},
+      "accuracy_meaning": {"score": 5, "label": "Excellent", "why": "Meaning accurately conveyed for all UI elements."},
+      "compliance_legal_integrity": {"score": "NA", "label": "NA", "why": "No legal content in this UI string set."},
+      "dialect_consistency": {"score": 3, "label": "Acceptable", "why": "Uses 'courriel' (Canadian) but 'communiquer avec' is neutral. 'Soutien technique' is acceptable in Canadian French. Mixed signals on dialect."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "All grammar correct. Proper JSON-safe string formatting maintained."},
+      "sentence_flow_clarity": {"score": 4, "label": "Good", "why": "Clear and concise UI text appropriate for the format."},
+      "consistency_across_translation": {"score": 5, "label": "Excellent", "why": "Consistent terminology within the UI string set."},
+      "cultural_relevance": {"score": 4, "label": "Good", "why": "UI language appropriate for Canadian French users."},
+      "tone_formality": {"score": 4, "label": "Good", "why": "Formal 'vous' form used consistently, appropriate for application UI."}
+    }
+  },
+  {
+    "trace_index": 2,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1456,
+    "judge_output_token_count": 1023,
+    "judge_latency_ms": 2890,
+    "judge_cost_usd": 0.0213,
+    "scores": {
+      "translation_coverage": {"score": 4, "label": "Good", "why": "All spoken content translated. VTT timing markers preserved correctly."},
+      "accuracy_meaning": {"score": 4, "label": "Good", "why": "Core meaning preserved. 'Five phases of a project lifecycle' accurately rendered."},
+      "compliance_legal_integrity": {"score": "NA", "label": "NA", "why": "No compliance content in this project management VTT."},
+      "dialect_consistency": {"score": 2, "label": "Below Average", "why": "VTT content uses metropolitan French patterns. 'Fondements' and 'échéanciers' are acceptable but overall tone lacks Canadian French character. 'Gestion de projet' is universal French."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "Grammar is correct throughout. Proper VTT format maintained."},
+      "sentence_flow_clarity": {"score": 3, "label": "Acceptable", "why": "Some subtitle segments are slightly long for comfortable reading at the given timestamps. Second cue runs to 4.2 seconds which is borderline."},
+      "consistency_across_translation": {"score": 4, "label": "Good", "why": "Consistent register and terminology across all VTT cues."},
+      "cultural_relevance": {"score": 4, "label": "Good", "why": "Content is culturally neutral and appropriate."},
+      "tone_formality": {"score": 4, "label": "Good", "why": "Professional instructional tone maintained in subtitle format."}
+    }
+  },
+  {
+    "trace_index": 3,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1389,
+    "judge_output_token_count": 967,
+    "judge_latency_ms": 2678,
+    "judge_cost_usd": 0.0198,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "Complete translation with no omissions. All three sentences fully rendered."},
+      "accuracy_meaning": {"score": 5, "label": "Excellent", "why": "Legal terminology accurately translated. 'Disciplinary action' and 'termination of employment' correctly rendered."},
+      "compliance_legal_integrity": {"score": 4, "label": "Good", "why": "Legal terms mostly well-translated. 'Federal and state regulations' translated to 'bundes- und landesrechtlichen Vorschriften' which is accurate for German legal context. Minor note: original references US-centric 'federal and state' which may need localization for German audience."},
+      "dialect_consistency": {"score": 5, "label": "Excellent", "why": "Standard High German (Hochdeutsch) used consistently throughout, which is the correct standard for de-de."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "Complex German sentence structures handled correctly. Compound words properly formed."},
+      "sentence_flow_clarity": {"score": 4, "label": "Good", "why": "Text reads naturally in German. Long compound sentence in the first clause is grammatically correct but could be more concise."},
+      "consistency_across_translation": {"score": 5, "label": "Excellent", "why": "Consistent formal register and legal terminology throughout."},
+      "cultural_relevance": {"score": 3, "label": "Acceptable", "why": "US-centric legal references (federal/state) translated literally. German compliance training would typically reference EU/German regulations rather than US framework."},
+      "tone_formality": {"score": 5, "label": "Excellent", "why": "Appropriately formal tone for legal/compliance content in German."}
+    }
+  },
+  {
+    "trace_index": 4,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1278,
+    "judge_output_token_count": 912,
+    "judge_latency_ms": 2456,
+    "judge_cost_usd": 0.0183,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "Both paragraphs fully translated with all concepts preserved."},
+      "accuracy_meaning": {"score": 5, "label": "Excellent", "why": "Leadership concepts accurately conveyed. 'Empowering individuals to take ownership' well-rendered as 'empoderando a las personas para que asuman la responsabilidad'."},
+      "compliance_legal_integrity": {"score": "NA", "label": "NA", "why": "No legal or compliance content in this leadership training text."},
+      "dialect_consistency": {"score": 5, "label": "Excellent", "why": "Consistent use of Peninsular Spanish (es-es). Uses 'explorarás' (vosotros implied context) and 'puedes' correctly."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "All grammatical structures correct. Subjunctive mood used properly in 'para que asuman'."},
+      "sentence_flow_clarity": {"score": 5, "label": "Excellent", "why": "Text flows naturally in Spanish. Paragraph structure preserved with good readability."},
+      "consistency_across_translation": {"score": 5, "label": "Excellent", "why": "Consistent tone and terminology between both paragraphs."},
+      "cultural_relevance": {"score": 4, "label": "Good", "why": "Leadership concepts translate well to Spanish business culture. 'Empoderar' is increasingly common in Spanish business contexts."},
+      "tone_formality": {"score": 4, "label": "Good", "why": "Appropriate mix of formal and engaging tone for training material. Tu/usted usage is consistent."}
+    }
+  },
+  {
+    "trace_index": 5,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1134,
+    "judge_output_token_count": 845,
+    "judge_latency_ms": 2123,
+    "judge_cost_usd": 0.0162,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "All PO msgid/msgstr pairs fully translated. Format perfectly preserved."},
+      "accuracy_meaning": {"score": 5, "label": "Excellent", "why": "UI strings accurately translated. 'This action cannot be undone' correctly rendered as 'Esta ação não pode ser desfeita'."},
+      "compliance_legal_integrity": {"score": "NA", "label": "NA", "why": "No compliance content in these UI strings."},
+      "dialect_consistency": {"score": 5, "label": "Excellent", "why": "Consistent Brazilian Portuguese throughout. 'Salvar' (BR) instead of 'Guardar' (PT-PT), 'excluir' (BR) instead of 'eliminar'."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "All grammar correct. Proper PO format maintained with no structural errors."},
+      "sentence_flow_clarity": {"score": 5, "label": "Excellent", "why": "UI strings are clear and concise, appropriate for button and dialog text."},
+      "consistency_across_translation": {"score": 5, "label": "Excellent", "why": "Consistent style across all three PO entries."},
+      "cultural_relevance": {"score": 5, "label": "Excellent", "why": "UI conventions appropriate for Brazilian Portuguese users."},
+      "tone_formality": {"score": 4, "label": "Good", "why": "Uses 'você' implied form (Tem certeza) which is appropriate for modern BR-PT applications."}
+    }
+  },
+  {
+    "trace_index": 6,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1367,
+    "judge_output_token_count": 945,
+    "judge_latency_ms": 2567,
+    "judge_cost_usd": 0.0194,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "All content translated completely. GDPR terminology and all module topics covered."},
+      "accuracy_meaning": {"score": 5, "label": "Excellent", "why": "Technical GDPR terms accurately translated. 'Data minimization' as 'データ最小化', 'purpose limitation' as '目的制限', 'rights of data subjects' as 'データ主体の権利' are all correct."},
+      "compliance_legal_integrity": {"score": 5, "label": "Excellent", "why": "GDPR terminology precisely translated using standard Japanese legal/regulatory translations."},
+      "dialect_consistency": {"score": "NA", "label": "NA", "why": "Japanese has no major dialect consideration for formal business writing."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "Correct Japanese grammar throughout. Proper use of particles and sentence-ending forms."},
+      "sentence_flow_clarity": {"score": 4, "label": "Good", "why": "Text reads well. Some sentences are slightly literal in structure but remain clear."},
+      "consistency_across_translation": {"score": 5, "label": "Excellent", "why": "Consistent formal register and GDPR terminology throughout."},
+      "cultural_relevance": {"score": 4, "label": "Good", "why": "GDPR framing is appropriate. Japanese audience familiar with GDPR through APPI alignment."},
+      "tone_formality": {"score": 5, "label": "Excellent", "why": "Appropriate desu/masu form used throughout. Formal but accessible for training content."}
+    }
+  },
+  {
+    "trace_index": 7,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1423,
+    "judge_output_token_count": 989,
+    "judge_latency_ms": 2678,
+    "judge_cost_usd": 0.0203,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "All XLIFF trans-units translated. XML structure perfectly preserved."},
+      "accuracy_meaning": {"score": 5, "label": "Excellent", "why": "Both UI strings accurately translated into Simplified Chinese."},
+      "compliance_legal_integrity": {"score": "NA", "label": "NA", "why": "No compliance content in these UI strings."},
+      "dialect_consistency": {"score": 5, "label": "Excellent", "why": "Consistent Simplified Chinese (zh-cn) throughout. Uses correct character set."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "Grammar correct. Natural Chinese sentence structure."},
+      "sentence_flow_clarity": {"score": 5, "label": "Excellent", "why": "UI strings are concise and clear for the XLIFF format."},
+      "consistency_across_translation": {"score": 5, "label": "Excellent", "why": "Consistent style between both translation units."},
+      "cultural_relevance": {"score": 5, "label": "Excellent", "why": "Translations use standard Chinese UI conventions."},
+      "tone_formality": {"score": 4, "label": "Good", "why": "Uses polite '您' form which is appropriate for application UI."}
+    }
+  },
+  {
+    "trace_index": 8,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1234,
+    "judge_output_token_count": 878,
+    "judge_latency_ms": 2345,
+    "judge_cost_usd": 0.0175,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "All content fully translated with no omissions."},
+      "accuracy_meaning": {"score": 5, "label": "Excellent", "why": "Communication concepts accurately conveyed in Korean. 'Active listening' as '적극적 경청' is correct."},
+      "compliance_legal_integrity": {"score": "NA", "label": "NA", "why": "No compliance content in communication training text."},
+      "dialect_consistency": {"score": "NA", "label": "NA", "why": "Korean does not have significant dialect variations for formal writing."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "Correct Korean grammar with proper particles and verb endings."},
+      "sentence_flow_clarity": {"score": 4, "label": "Good", "why": "Text reads naturally. Comma-separated list structure maintained effectively."},
+      "consistency_across_translation": {"score": 5, "label": "Excellent", "why": "Consistent formal register throughout."},
+      "cultural_relevance": {"score": 5, "label": "Excellent", "why": "Workplace communication concepts resonate well in Korean business culture where hierarchy and communication style are important."},
+      "tone_formality": {"score": 5, "label": "Excellent", "why": "Appropriate formal '합니다' speech level for professional training."}
+    }
+  },
+  {
+    "trace_index": 9,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1567,
+    "judge_output_token_count": 1089,
+    "judge_latency_ms": 2890,
+    "judge_cost_usd": 0.0224,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "Both paragraphs fully translated. All legal terminology and policy details preserved."},
+      "accuracy_meaning": {"score": 5, "label": "Excellent", "why": "Legal terms precisely translated. 'Harassment', 'retaliation', 'disciplinary action' all correctly rendered in French."},
+      "compliance_legal_integrity": {"score": 4, "label": "Good", "why": "Legal terminology well-translated. 'Retaliation' as 'représailles' and 'complaint' as 'plainte' are correct. However, 'company hotline' could be more specific in French legal context."},
+      "dialect_consistency": {"score": 5, "label": "Excellent", "why": "Consistent metropolitan French (fr-fr) throughout. No Canadian French markers present, which is correct for this target."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "Complex legal sentences handled with correct grammar. All agreements and conjugations proper."},
+      "sentence_flow_clarity": {"score": 4, "label": "Good", "why": "Text is clear and readable. Some sentences are long but maintain coherence."},
+      "consistency_across_translation": {"score": 5, "label": "Excellent", "why": "Consistent legal register across both paragraphs."},
+      "cultural_relevance": {"score": 4, "label": "Good", "why": "Anti-harassment policy framing is appropriate for French workplace context."},
+      "tone_formality": {"score": 5, "label": "Excellent", "why": "Appropriately formal and authoritative tone for policy documentation."}
+    }
+  },
+  {
+    "trace_index": 10,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1489,
+    "judge_output_token_count": 1034,
+    "judge_latency_ms": 2789,
+    "judge_cost_usd": 0.0212,
+    "scores": {
+      "translation_coverage": {"score": 4, "label": "Good", "why": "All four VTT cues translated. Timing preserved correctly."},
+      "accuracy_meaning": {"score": 5, "label": "Excellent", "why": "Key takeaways accurately rendered. 'Document your decisions' and 'reasoning behind them' correctly translated."},
+      "compliance_legal_integrity": {"score": "NA", "label": "NA", "why": "No compliance content in project management VTT."},
+      "dialect_consistency": {"score": 5, "label": "Excellent", "why": "Standard High German (de-de) used consistently. Formal 'Sie' form appropriate for training context."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "All VTT cues grammatically correct. Imperative forms used correctly."},
+      "sentence_flow_clarity": {"score": 3, "label": "Acceptable", "why": "Third cue 'Kommunizieren Sie Änderungen zeitnah an alle Beteiligten' is slightly awkward. 'Beteiligten' while correct is less natural than 'Stakeholder' which is commonly used in German business."},
+      "consistency_across_translation": {"score": 5, "label": "Excellent", "why": "Consistent formal register across all four cues."},
+      "cultural_relevance": {"score": 4, "label": "Good", "why": "Content appropriate for German business audience."},
+      "tone_formality": {"score": 5, "label": "Excellent", "why": "Formal 'Sie' form used consistently. Professional instructional tone maintained."}
+    }
+  },
+  {
+    "trace_index": 11,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1534,
+    "judge_output_token_count": 1067,
+    "judge_latency_ms": 2901,
+    "judge_cost_usd": 0.0219,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "Both paragraphs fully translated. Complex concepts about unconscious bias preserved."},
+      "accuracy_meaning": {"score": 4, "label": "Good", "why": "Core meaning well-preserved. 'Unconscious biases' as 'التحيزات اللاواعية' is accurate. 'Social stereotypes' as 'صور نمطية اجتماعية' is correct."},
+      "compliance_legal_integrity": {"score": "NA", "label": "NA", "why": "No legal/compliance content in this DEI training text."},
+      "dialect_consistency": {"score": 4, "label": "Good", "why": "Modern Standard Arabic (MSA) used consistently. No colloquial intrusions."},
+      "grammar": {"score": 4, "label": "Good", "why": "Arabic grammar mostly correct. Some complex sentence structures slightly simplified but remain grammatically sound."},
+      "sentence_flow_clarity": {"score": 4, "label": "Good", "why": "Right-to-left text flows well. Sentence structure is clear and readable."},
+      "consistency_across_translation": {"score": 5, "label": "Excellent", "why": "Consistent MSA register and DEI terminology throughout."},
+      "cultural_relevance": {"score": 3, "label": "Acceptable", "why": "DEI concepts are becoming more common in MENA corporate training but some terminology may feel foreign. 'Unconscious bias' training is less established in Arabic-speaking business cultures."},
+      "tone_formality": {"score": 4, "label": "Good", "why": "Formal Arabic appropriate for professional training. Uses second person plural correctly."}
+    }
+  },
+  {
+    "trace_index": 12,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1289,
+    "judge_output_token_count": 912,
+    "judge_latency_ms": 2456,
+    "judge_cost_usd": 0.0185,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "All content including numbered list fully translated."},
+      "accuracy_meaning": {"score": 4, "label": "Good", "why": "Meaning preserved well. Course titles translated appropriately. 'Data Analytics' as 'Analisi dei Dati' is correct."},
+      "compliance_legal_integrity": {"score": "NA", "label": "NA", "why": "No compliance content."},
+      "dialect_consistency": {"score": 5, "label": "Excellent", "why": "Standard Italian used throughout. No regional dialect issues."},
+      "grammar": {"score": 4, "label": "Good", "why": "Grammar correct. 'Migliori Pratiche' capitalization follows English pattern rather than Italian convention where only first word would be capitalized."},
+      "sentence_flow_clarity": {"score": 5, "label": "Excellent", "why": "Clear and natural Italian. List structure preserved effectively."},
+      "consistency_across_translation": {"score": 5, "label": "Excellent", "why": "Consistent tone and style throughout."},
+      "cultural_relevance": {"score": 4, "label": "Good", "why": "Dashboard is used as-is (loanword commonly accepted in Italian tech/business contexts)."},
+      "tone_formality": {"score": 4, "label": "Good", "why": "Uses informal 'tu' form ('tuo responsabile', 'Completa', 'Monitora') which is increasingly common in Italian workplace apps."}
+    }
+  },
+  {
+    "trace_index": 13,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1456,
+    "judge_output_token_count": 1012,
+    "judge_latency_ms": 2678,
+    "judge_cost_usd": 0.0207,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "Both paragraphs fully translated. All business concepts and dates preserved."},
+      "accuracy_meaning": {"score": 4, "label": "Good", "why": "360-degree feedback model accurately described. Date preserved correctly. 'One-on-one meeting' well-rendered as 'rencontre individuelle'."},
+      "compliance_legal_integrity": {"score": "NA", "label": "NA", "why": "No legal/compliance content. Performance review process description is informational."},
+      "dialect_consistency": {"score": 2, "label": "Below Average", "why": "Uses 'rendement' which is Canadian but 'subordonnés directs' and 'superviseurs' are metropolitan French. 'Rétroaction' is excellent Canadian French. Inconsistent dialect markers. 'Milieu professionnel' in place of 'milieu de travail'."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "Grammar is correct throughout. Complex sentence structures properly handled."},
+      "sentence_flow_clarity": {"score": 4, "label": "Good", "why": "Text reads naturally. The explanation of 360-degree feedback is clear."},
+      "consistency_across_translation": {"score": 3, "label": "Acceptable", "why": "Inconsistent dialect usage within the same document. Mixes Canadian and metropolitan French vocabulary."},
+      "cultural_relevance": {"score": 4, "label": "Good", "why": "Performance review concepts transfer well to Canadian French business context."},
+      "tone_formality": {"score": 4, "label": "Good", "why": "Formal 'vous' form used consistently. Professional HR communication tone."}
+    }
+  },
+  {
+    "trace_index": 14,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1312,
+    "judge_output_token_count": 934,
+    "judge_latency_ms": 2456,
+    "judge_cost_usd": 0.0189,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "All JSON keys and values translated. Structure preserved."},
+      "accuracy_meaning": {"score": 5, "label": "Excellent", "why": "UI strings accurately translated. 'Course Complete' as '课程完成' is precise."},
+      "compliance_legal_integrity": {"score": "NA", "label": "NA", "why": "No compliance content."},
+      "dialect_consistency": {"score": 5, "label": "Excellent", "why": "Consistent Simplified Chinese throughout. Correct character set for zh-cn."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "All Chinese grammar correct. Natural sentence structure."},
+      "sentence_flow_clarity": {"score": 5, "label": "Excellent", "why": "UI strings are clear and concise."},
+      "consistency_across_translation": {"score": 5, "label": "Excellent", "why": "Consistent style across all JSON values."},
+      "cultural_relevance": {"score": 5, "label": "Excellent", "why": "Congratulatory tone and certificate download concept appropriate for Chinese users."},
+      "tone_formality": {"score": 4, "label": "Good", "why": "Polite '您' form used. Appropriate formality for application UI."}
+    }
+  },
+  {
+    "trace_index": 15,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1478,
+    "judge_output_token_count": 1034,
+    "judge_latency_ms": 2789,
+    "judge_cost_usd": 0.0211,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "Both paragraphs fully translated including all safety details."},
+      "accuracy_meaning": {"score": 5, "label": "Excellent", "why": "Safety terminology precisely translated. 'Fire exits', 'assembly points', 'evacuate' all correct."},
+      "compliance_legal_integrity": {"score": 5, "label": "Excellent", "why": "Fire safety compliance content accurately preserved. Mandatory participation statement properly translated."},
+      "dialect_consistency": {"score": 2, "label": "Below Average", "why": "Uses 'bâtiment' (neutral/metropolitan) instead of more Canadian 'édifice'. 'Exercices d'évacuation' is standard but 'exercices de feu' or 'pratiques d'évacuation' would be more Canadian. 'Milieu de travail' is correctly Canadian."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "All grammar correct. Imperative and declarative sentences properly formed."},
+      "sentence_flow_clarity": {"score": 4, "label": "Good", "why": "Clear and direct safety instructions. Appropriate urgency conveyed."},
+      "consistency_across_translation": {"score": 4, "label": "Good", "why": "Mostly consistent but dialect mixing slightly affects overall consistency."},
+      "cultural_relevance": {"score": 4, "label": "Good", "why": "Fire safety practices are universal. Content appropriate for Canadian workplace."},
+      "tone_formality": {"score": 5, "label": "Excellent", "why": "Authoritative and direct tone appropriate for safety instructions."}
+    }
+  },
+  {
+    "trace_index": 16,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1345,
+    "judge_output_token_count": 956,
+    "judge_latency_ms": 2567,
+    "judge_cost_usd": 0.0193,
+    "scores": {
+      "translation_coverage": {"score": 3, "label": "Acceptable", "why": "All three VTT cues translated but the last cue ending feels slightly truncated in natural reading rhythm compared to source."},
+      "accuracy_meaning": {"score": 5, "label": "Excellent", "why": "Customer service concepts accurately conveyed. 'Brand ambassador' well-translated as 'embajador de marca'."},
+      "compliance_legal_integrity": {"score": "NA", "label": "NA", "why": "No compliance content."},
+      "dialect_consistency": {"score": 5, "label": "Excellent", "why": "Consistent Peninsular Spanish. 'Ponte' (tú imperative) and natural phrasing for es-es."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "All grammar correct including imperative forms."},
+      "sentence_flow_clarity": {"score": 3, "label": "Acceptable", "why": "Second VTT cue is quite long for subtitle display. The text at 00:00:06.000-00:00:10.800 may be hard to read in the allotted 4.8 seconds."},
+      "consistency_across_translation": {"score": 5, "label": "Excellent", "why": "Consistent informal-professional tone across all cues."},
+      "cultural_relevance": {"score": 4, "label": "Good", "why": "Customer service excellence concepts transfer well to Spanish business culture."},
+      "tone_formality": {"score": 4, "label": "Good", "why": "Uses tú form which is appropriate for modern Spanish corporate training video."}
+    }
+  },
+  {
+    "trace_index": 17,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1234,
+    "judge_output_token_count": 878,
+    "judge_latency_ms": 2345,
+    "judge_cost_usd": 0.0175,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "Full translation including the Eisenhower Matrix reference preserved."},
+      "accuracy_meaning": {"score": 5, "label": "Excellent", "why": "Time management concepts accurately rendered. Eisenhower Matrix name preserved as proper noun."},
+      "compliance_legal_integrity": {"score": "NA", "label": "NA", "why": "No compliance content."},
+      "dialect_consistency": {"score": 5, "label": "Excellent", "why": "Consistent Brazilian Portuguese. Natural phrasing throughout."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "Grammar correct. Good use of Brazilian Portuguese imperative 'Priorize', 'Use'."},
+      "sentence_flow_clarity": {"score": 5, "label": "Excellent", "why": "Text flows naturally. The em dash is preserved and reads well."},
+      "consistency_across_translation": {"score": 5, "label": "Excellent", "why": "Consistent style and register throughout."},
+      "cultural_relevance": {"score": 5, "label": "Excellent", "why": "Productivity and time management concepts resonate well in Brazilian business context."},
+      "tone_formality": {"score": 4, "label": "Good", "why": "Uses imperative form ('Priorize') which is direct but appropriate for instructional content."}
+    }
+  },
+  {
+    "trace_index": 18,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1567,
+    "judge_output_token_count": 1089,
+    "judge_latency_ms": 2901,
+    "judge_cost_usd": 0.0224,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "All three paragraphs fully translated including compliance details."},
+      "accuracy_meaning": {"score": 4, "label": "Good", "why": "Legal terminology well-translated. 'Confidentiality acknowledgment form' as 'formulaire de reconnaissance de confidentialité' is accurate."},
+      "compliance_legal_integrity": {"score": 3, "label": "Acceptable", "why": "Legal terms translated but 'fines and imprisonment' as 'amendes et peines d'emprisonnement' follows metropolitan French legal conventions. Canadian French legal terminology differs slightly. 'Need-to-know principle' as 'principe du besoin d'en connaître' is correct but wordy."},
+      "dialect_consistency": {"score": 1, "label": "Poor", "why": "Heavily metropolitan French throughout. 'Informations' (FR) vs 'information' (CA), 'annuellement' (standard) but overall phrasing follows metropolitan French patterns. 'Sanctions juridiques' is metropolitan; Canadian French would more commonly use 'conséquences légales'. This reads as European French, not Canadian."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "Grammar is perfect throughout. Complex legal sentences correctly structured."},
+      "sentence_flow_clarity": {"score": 4, "label": "Good", "why": "Text is clear and readable. Key topics section well-formatted with colon-separated list."},
+      "consistency_across_translation": {"score": 3, "label": "Acceptable", "why": "Consistent within itself but consistently metropolitan French rather than the target Canadian French."},
+      "cultural_relevance": {"score": 3, "label": "Acceptable", "why": "Content is relevant but legal framework references would need localization for Canadian context (Canadian privacy law vs US references)."},
+      "tone_formality": {"score": 5, "label": "Excellent", "why": "Appropriately formal and authoritative for compliance training content."}
+    }
+  },
+  {
+    "trace_index": 19,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1289,
+    "judge_output_token_count": 912,
+    "judge_latency_ms": 2456,
+    "judge_cost_usd": 0.0185,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "All four PO msgid/msgstr pairs fully translated. Format perfectly preserved including %d%% placeholder."},
+      "accuracy_meaning": {"score": 5, "label": "Excellent", "why": "UI strings accurately translated. Progress placeholder '%d%%' correctly preserved."},
+      "compliance_legal_integrity": {"score": "NA", "label": "NA", "why": "No compliance content in UI navigation strings."},
+      "dialect_consistency": {"score": "NA", "label": "NA", "why": "Japanese has no dialect considerations for formal UI text."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "All grammar correct. Natural Japanese for UI labels."},
+      "sentence_flow_clarity": {"score": 5, "label": "Excellent", "why": "UI strings are appropriately concise and clear."},
+      "consistency_across_translation": {"score": 5, "label": "Excellent", "why": "Consistent style across all four PO entries."},
+      "cultural_relevance": {"score": 5, "label": "Excellent", "why": "Standard Japanese UI conventions followed."},
+      "tone_formality": {"score": 4, "label": "Good", "why": "Neutral formal register appropriate for application interface."}
+    }
+  },
+  {
+    "trace_index": 20,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1456,
+    "judge_output_token_count": 1012,
+    "judge_latency_ms": 2678,
+    "judge_cost_usd": 0.0207,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "Both paragraphs fully translated. All DEI concepts preserved."},
+      "accuracy_meaning": {"score": 5, "label": "Excellent", "why": "Complex DEI concepts accurately rendered in Korean. 'Business imperatives' as '비즈니스 필수 요소' is accurate."},
+      "compliance_legal_integrity": {"score": "NA", "label": "NA", "why": "No legal/compliance content."},
+      "dialect_consistency": {"score": "NA", "label": "NA", "why": "Korean formal writing has no significant dialect variation."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "Correct Korean grammar throughout including complex subordinate clauses."},
+      "sentence_flow_clarity": {"score": 4, "label": "Good", "why": "Text reads well. Em dash effectively used to mirror source text style."},
+      "consistency_across_translation": {"score": 5, "label": "Excellent", "why": "Consistent formal register and DEI terminology."},
+      "cultural_relevance": {"score": 4, "label": "Good", "why": "DEI concepts increasingly important in Korean corporate culture. Translation handles cultural transfer well."},
+      "tone_formality": {"score": 5, "label": "Excellent", "why": "Formal '합니다' speech level appropriate for corporate training."}
+    }
+  },
+  {
+    "trace_index": 21,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1534,
+    "judge_output_token_count": 1067,
+    "judge_latency_ms": 2890,
+    "judge_cost_usd": 0.0218,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "All three XLIFF trans-units translated. XML structure perfectly preserved."},
+      "accuracy_meaning": {"score": 5, "label": "Excellent", "why": "All three UI strings accurately translated into Arabic."},
+      "compliance_legal_integrity": {"score": "NA", "label": "NA", "why": "No compliance content in these error/status messages."},
+      "dialect_consistency": {"score": 4, "label": "Good", "why": "Modern Standard Arabic used consistently. Appropriate for pan-Arab audience."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "Arabic grammar correct throughout. Proper use of imperative and declarative forms."},
+      "sentence_flow_clarity": {"score": 5, "label": "Excellent", "why": "Short UI strings are clear and direct."},
+      "consistency_across_translation": {"score": 5, "label": "Excellent", "why": "Consistent formal register across all translation units."},
+      "cultural_relevance": {"score": 5, "label": "Excellent", "why": "Standard error and status message patterns appropriate for Arabic users."},
+      "tone_formality": {"score": 4, "label": "Good", "why": "Formal 'يرجى' (please) form used appropriately for application messages."}
+    }
+  },
+  {
+    "trace_index": 22,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1467,
+    "judge_output_token_count": 1023,
+    "judge_latency_ms": 2789,
+    "judge_cost_usd": 0.0209,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "Both paragraphs fully translated. Thomas-Kilmann model and all five modes preserved."},
+      "accuracy_meaning": {"score": 4, "label": "Good", "why": "Conflict resolution modes accurately translated. 'Competing' as 'compétition', 'collaborating' as 'collaboration' etc. are correct. Minor: 'accommodating' as 'accommodation' is acceptable but 'conciliation' might be more natural."},
+      "compliance_legal_integrity": {"score": "NA", "label": "NA", "why": "No compliance content in conflict resolution training."},
+      "dialect_consistency": {"score": 2, "label": "Below Average", "why": "Uses 'milieu professionnel' (metropolitan) instead of 'milieu de travail' (Canadian). 'Flexibilité' is neutral but overall phrasing follows metropolitan French patterns rather than Canadian."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "Grammar correct throughout. List of five modes properly punctuated."},
+      "sentence_flow_clarity": {"score": 4, "label": "Good", "why": "Text flows well. The colon-separated list of five modes is clear and readable."},
+      "consistency_across_translation": {"score": 4, "label": "Good", "why": "Mostly consistent but the dialect mixing creates some inconsistency."},
+      "cultural_relevance": {"score": 4, "label": "Good", "why": "Thomas-Kilmann model is used in Canadian workplaces. Content is culturally appropriate."},
+      "tone_formality": {"score": 4, "label": "Good", "why": "Professional training tone with 'vous' form. Appropriate for workplace training."}
+    }
+  },
+  {
+    "trace_index": 23,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1389,
+    "judge_output_token_count": 978,
+    "judge_latency_ms": 2678,
+    "judge_cost_usd": 0.0199,
+    "scores": {
+      "translation_coverage": {"score": 4, "label": "Good", "why": "All four VTT cues translated. However, the last cue's translation is slightly longer than ideal for the 5-second display window."},
+      "accuracy_meaning": {"score": 5, "label": "Excellent", "why": "Cybersecurity concepts accurately rendered. 'Phishing' kept as-is (standard loanword). 'Attack vector' correctly translated."},
+      "compliance_legal_integrity": {"score": "NA", "label": "NA", "why": "No compliance content, though cybersecurity training relates to security policy."},
+      "dialect_consistency": {"score": 3, "label": "Acceptable", "why": "Uses 'hameçonnage' which is Canadian French for 'phishing' (good). But 'courriels suspects' while Canadian, is mixed with 'à l'échelle mondiale' (neutral). Overall mixed but leaning Canadian."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "All grammar correct. Imperative forms properly used."},
+      "sentence_flow_clarity": {"score": 3, "label": "Acceptable", "why": "Second cue is very long for a 4.5-second VTT segment. Reading speed would be challenging. Last cue also dense."},
+      "consistency_across_translation": {"score": 4, "label": "Good", "why": "Reasonably consistent register across cues."},
+      "cultural_relevance": {"score": 4, "label": "Good", "why": "Cybersecurity awareness is universal. Content appropriate for Canadian French audience."},
+      "tone_formality": {"score": 4, "label": "Good", "why": "Direct and instructional tone appropriate for security training video."}
+    }
+  },
+  {
+    "trace_index": 24,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1389,
+    "judge_output_token_count": 967,
+    "judge_latency_ms": 2567,
+    "judge_cost_usd": 0.0198,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "Both paragraphs fully translated including the EQ vs IQ comparison."},
+      "accuracy_meaning": {"score": 5, "label": "Excellent", "why": "Emotional intelligence concepts accurately rendered. 'Four domains' correctly listed in German."},
+      "compliance_legal_integrity": {"score": "NA", "label": "NA", "why": "No compliance content."},
+      "dialect_consistency": {"score": 5, "label": "Excellent", "why": "Standard High German (de-de) used consistently. Technical psychology terms correctly adapted."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "Complex German sentence structures handled correctly. All compound words properly formed."},
+      "sentence_flow_clarity": {"score": 4, "label": "Good", "why": "Text reads naturally. The four domains are clearly listed."},
+      "consistency_across_translation": {"score": 5, "label": "Excellent", "why": "Consistent formal register and terminology."},
+      "cultural_relevance": {"score": 5, "label": "Excellent", "why": "Emotional intelligence is a well-established concept in German business culture."},
+      "tone_formality": {"score": 5, "label": "Excellent", "why": "Appropriately formal for professional development training in German."}
+    }
+  },
+  {
+    "trace_index": 25,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1312,
+    "judge_output_token_count": 934,
+    "judge_latency_ms": 2456,
+    "judge_cost_usd": 0.0189,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "All JSON keys and values translated. Date correctly preserved."},
+      "accuracy_meaning": {"score": 4, "label": "Good", "why": "Core meaning preserved. 'Introduction to Machine Learning' as 'Introduction à l'apprentissage automatique' is accurate. 'Penalty' as 'pénalité' is correct."},
+      "compliance_legal_integrity": {"score": "NA", "label": "NA", "why": "No compliance content in overdue assignment notification."},
+      "dialect_consistency": {"score": 2, "label": "Below Average", "why": "Uses 'devoir' which is neutral. 'Dès que possible' is standard French. 'Pénalité' is metropolitan; Canadian French would use 'pénalité' too but the overall register is more European. Missing distinctly Canadian vocabulary."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "Grammar correct. JSON string formatting maintained properly."},
+      "sentence_flow_clarity": {"score": 4, "label": "Good", "why": "UI notification text is clear and concise."},
+      "consistency_across_translation": {"score": 4, "label": "Good", "why": "Consistent tone within the notification."},
+      "cultural_relevance": {"score": 4, "label": "Good", "why": "Notification patterns appropriate for Canadian French users."},
+      "tone_formality": {"score": 4, "label": "Good", "why": "Formal 'vous' form used. Appropriate urgency without being alarming."}
+    }
+  },
+  {
+    "trace_index": 26,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1478,
+    "judge_output_token_count": 1034,
+    "judge_latency_ms": 2789,
+    "judge_cost_usd": 0.0211,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "Both paragraphs fully translated. ADKAR model components all preserved."},
+      "accuracy_meaning": {"score": 5, "label": "Excellent", "why": "Change management concepts accurately rendered. ADKAR components correctly translated with Japanese equivalents in parentheses."},
+      "compliance_legal_integrity": {"score": "NA", "label": "NA", "why": "No compliance content."},
+      "dialect_consistency": {"score": "NA", "label": "NA", "why": "Japanese formal writing has no significant dialect variation."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "Correct Japanese grammar. Complex concepts expressed with proper particle usage."},
+      "sentence_flow_clarity": {"score": 5, "label": "Excellent", "why": "Text flows naturally. ADKAR acronym explanation is clear with Japanese translations in parentheses."},
+      "consistency_across_translation": {"score": 5, "label": "Excellent", "why": "Consistent formal business register throughout."},
+      "cultural_relevance": {"score": 4, "label": "Good", "why": "Change management is highly relevant in Japanese business. ADKAR model may be less known but the explanation provides context."},
+      "tone_formality": {"score": 5, "label": "Excellent", "why": "Appropriate desu/masu form for professional training content."}
+    }
+  },
+  {
+    "trace_index": 27,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1234,
+    "judge_output_token_count": 878,
+    "judge_latency_ms": 2345,
+    "judge_cost_usd": 0.0175,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "All content fully translated with no omissions."},
+      "accuracy_meaning": {"score": 5, "label": "Excellent", "why": "Remote work concepts accurately conveyed. 'Burnout' as 'épuisement professionnel' is the correct Canadian French term."},
+      "compliance_legal_integrity": {"score": "NA", "label": "NA", "why": "No compliance content."},
+      "dialect_consistency": {"score": 3, "label": "Acceptable", "why": "Uses 'épuisement professionnel' (good, Canadian/universal). 'Meilleures pratiques' is standard. Overall neutral rather than distinctly Canadian French. Not incorrect but not maximally localized."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "All grammar correct. Imperative 'Établissez' properly formed."},
+      "sentence_flow_clarity": {"score": 5, "label": "Excellent", "why": "Text is clear and concise. Good rhythm for instructional content."},
+      "consistency_across_translation": {"score": 5, "label": "Excellent", "why": "Consistent style throughout the short text."},
+      "cultural_relevance": {"score": 5, "label": "Excellent", "why": "Remote work practices are universally relevant. Content appropriate for Canadian French audience."},
+      "tone_formality": {"score": 4, "label": "Good", "why": "Formal imperative 'vous' form used. Direct and practical tone."}
+    }
+  },
+  {
+    "trace_index": 28,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1456,
+    "judge_output_token_count": 1012,
+    "judge_latency_ms": 2678,
+    "judge_cost_usd": 0.0207,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "Both paragraphs fully translated including all ergonomics details."},
+      "accuracy_meaning": {"score": 5, "label": "Excellent", "why": "Ergonomics terminology accurately translated. All key areas correctly listed."},
+      "compliance_legal_integrity": {"score": 4, "label": "Good", "why": "Workplace health and safety content preserved. 'Repetitive strain injuries' correctly translated as 'lesiones por esfuerzo repetitivo'."},
+      "dialect_consistency": {"score": 5, "label": "Excellent", "why": "Consistent Peninsular Spanish (es-es). Uses 'ratón' (es-es) rather than 'mouse' (common in Latin America). 'Puesto de trabajo' is standard es-es."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "All grammar correct. Complex sentences properly structured."},
+      "sentence_flow_clarity": {"score": 4, "label": "Good", "why": "Text reads naturally. Key areas list is clear and well-formatted."},
+      "consistency_across_translation": {"score": 5, "label": "Excellent", "why": "Consistent formal register throughout."},
+      "cultural_relevance": {"score": 5, "label": "Excellent", "why": "Workplace ergonomics content is culturally universal and appropriate for Spanish audience."},
+      "tone_formality": {"score": 4, "label": "Good", "why": "Uses formal 'usted' form ('Complete', 'su configuración'). Appropriate for workplace training."}
+    }
+  },
+  {
+    "trace_index": 29,
+    "assessment_prompt_version": "v22",
+    "judge_model_id": "anthropic.claude-sonnet-4-6-20250514-v1:0",
+    "judge_input_token_count": 1389,
+    "judge_output_token_count": 967,
+    "judge_latency_ms": 2567,
+    "judge_cost_usd": 0.0198,
+    "scores": {
+      "translation_coverage": {"score": 5, "label": "Excellent", "why": "Both paragraphs fully translated including Agile principles."},
+      "accuracy_meaning": {"score": 5, "label": "Excellent", "why": "Agile methodology concepts accurately rendered. 'Sprints' preserved as standard industry term."},
+      "compliance_legal_integrity": {"score": "NA", "label": "NA", "why": "No compliance content in Agile methodology training."},
+      "dialect_consistency": {"score": 5, "label": "Excellent", "why": "Consistent metropolitan French (fr-fr) throughout. No Canadian French markers present, which is correct for this target."},
+      "grammar": {"score": 5, "label": "Excellent", "why": "All grammar correct. Complex comparative structures properly handled."},
+      "sentence_flow_clarity": {"score": 5, "label": "Excellent", "why": "Text flows naturally. The three key principles are clearly structured with parallel construction."},
+      "consistency_across_translation": {"score": 5, "label": "Excellent", "why": "Consistent register and terminology throughout."},
+      "cultural_relevance": {"score": 5, "label": "Excellent", "why": "Agile methodology is widely adopted in French business context. Terminology is well-established."},
+      "tone_formality": {"score": 4, "label": "Good", "why": "Professional instructional tone. Appropriate for corporate training content."}
+    }
+  }
+]
